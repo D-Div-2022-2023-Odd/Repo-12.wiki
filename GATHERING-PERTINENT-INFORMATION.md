@@ -20,7 +20,7 @@
 |||Belt||To connect the motor to the cradle|
 |||Baby cradle||It is used to carry a baby and oscillate automatically with a certain speed for comfort sleep of the baby|
 |||Charge connector||To connect the motor to the power supply|
-|4|MIC sound sensor||Detect sound waves and convert it to electrical signals|It detects sound waves|Shwetha H|https://youtu.be/HmolP5-hqTA|
+|4|MIC sound sensor||Detect sound waves and convert it to electrical signals|It detects sound waves|Shwetha S H|https://youtu.be/HmolP5-hqTA|
 ||1.6*2 LCD display||Principle of blocking light|When voltage is applied they change their direction and they turn vertical to the glass surface|
 ||Servo motor||Works on width modulation|Converts the control signal of the controller into the rotational angular displacement of the motor output shaft|
 ||Moisture sensor||The sensor uses capacitance to measure dielectric permittivity of surrounding medium|Calculating pore water conductivity|
