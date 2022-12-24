@@ -25,3 +25,11 @@
 ||Servo motor||Works on width modulation|Converts the control signal of the controller into the rotational angular displacement of the motor output shaft|
 ||Moisture sensor||The sensor uses capacitance to measure dielectric permittivity of surrounding medium|Calculating pore water conductivity|
 ||Arduino UNO R3 board||Used to upload a program to the microcontroller using a USB cable|Program can be loaded on to it from the easy-to-use arduino computer program|
+|5|MIC||When baby cries in the cradle,microphone detects it and converts the sound signal into electrical signal. The electrical signal is then fed into amplifier|It senses the sound|Varun Sagar|https://drive.google.com/file/d/1HcQ9nDf_OLvMdAK5ZhBKfQpPy9lI7EN6/view?usp=drivesdk|
+||Driver circuit||This isolates the PIC and ICs from electrical problems|It supplies essential power to drive the motor|
+||Wet sensor||It is a moisture sensor having two leads in mesh form. When baby wets the mattresses the two leads become short and signal is send to the alarm|It alerts the wetness of the bed by the baby|
+||Alarm|||When mattress is wet and when baby cries for a specific time, it alerts the parents||
+|6|Fan facility|||Fan can be turned normally and automatically|Varun Sagar|https://drive.google.com/file/d/1HZwZdMmXlR47FXNKu8g2SHlXMd7sb4En/view?usp=drivesdk|
+||Music generation|||It is played by remote on bluetooth|
+|7|GSM Module|||Ability to be remotedly communicate via GSM communication|Varun Sagar|https://drive.google.com/file/d/1HL6OO4ce_wuozkqFygXJEDKDjAZEYqlm/view?usp=drivesdk|
+||Arduino camera|||By this parents have the ability to watch the baby inside the crib|
