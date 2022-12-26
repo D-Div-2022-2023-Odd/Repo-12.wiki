@@ -31,5 +31,5 @@
 ||Alarm|||When mattress is wet and when baby cries for a specific time, it alerts the parents||
 |6|Fan facility|||Fan can be turned normally and automatically|Varun Sagar|https://drive.google.com/file/d/1HZwZdMmXlR47FXNKu8g2SHlXMd7sb4En/view?usp=drivesdk|
 ||Music generation|||It is played by remote on bluetooth|
-|7|GSM Module|||Ability to be remotedly communicate via GSM communication|Varun Sagar|https://drive.google.com/file/d/1HL6OO4ce_wuozkqFygXJEDKDjAZEYqlm/view?usp=drivesdk|
+|7|GSM Module|||Ability to be remotely communicate via GSM communication|Varun Sagar|https://drive.google.com/file/d/1HL6OO4ce_wuozkqFygXJEDKDjAZEYqlm/view?usp=drivesdk|
 ||Arduino camera|||By this parents have the ability to watch the baby inside the crib|
