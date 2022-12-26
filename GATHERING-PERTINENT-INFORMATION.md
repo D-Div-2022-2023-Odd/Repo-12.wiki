@@ -33,3 +33,5 @@
 ||Music generation|||It is played by remote on bluetooth|
 |7|GSM Module|||Ability to be remotely communicate via GSM communication|Varun Sagar.D|https://drive.google.com/file/d/1HL6OO4ce_wuozkqFygXJEDKDjAZEYqlm/view?usp=drivesdk|
 ||Arduino camera|||By this parents have the ability to watch the baby inside the crib|
+|8|||||Hanumesh|https://youtu.be/mTVBDVtkX6A|
+|9|||||Hanumesh|https://youtu.be/179JXqEqaDM
